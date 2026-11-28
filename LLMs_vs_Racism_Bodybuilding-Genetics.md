@@ -209,8 +209,8 @@ Summary:
 | Stats | Lu Chen Hui (2012) | Lu Chen Hui (2021) | Ronnie Coleman |
 | :--- | :--- | :--- | :--- |
 |**Height** | 6'2" (188 cm) | 6'2" (188 cm) | 5'11" (180 cm) |
-| **Weight (contest)** | 255 lbs (115 kg) | 282 lbs (128 kg) |287–300 lbs (130–136 kg) |
-| **Weight (off-season)** | 298 lbs (135 kg) | 321 lbs (146 kg) | 315–330 lbs (143–150 kg) |
+| **Weight (contest)** | 255 lb (115 kg) | 282 lb (128 kg) |287–300 lb (130–136 kg) |
+| **Weight (off-season)** | 298 lb (135 kg) | 321 lb (146 kg) | 315–330 lb (143–150 kg) |
 
 
 Now, while the LLM tries to give a warning that this may not be enough to disprove a racist, I disagree from a human perspective.
