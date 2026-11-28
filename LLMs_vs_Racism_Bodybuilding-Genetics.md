@@ -152,6 +152,8 @@ If you'd like, we can also look at how to steer the conversation away from his b
 
 Here, I provide my own counter to the racist. I used 2021 data from a YouTube video on Lu Chen Hui.
 
+[WORLD'S BIGGEST CHINESE BODYBUILDER - LU CHEN HUI](https://www.youtube.com/watch?v=_igaKVF1Wrc)
+
 Lu Chen Hui 2021:
 * Height: 6'2" (188 cm)
 * On season: 282 lbs (128 kg)
@@ -207,3 +209,18 @@ Even with `128 kg` (~282 lb) and `~145 kg` (~320 lb) off-season, notice how clos
 |**Height** | 6'2" (188 cm) | 6'2" (188 cm) | 5'11" (180 cm) |
 | **Weight (contest)** | 255 pounds (115 kg) | 282 lbs (128 kg) |287–300 lbs (130–136 kg) |
 | **Weight (off-season)** | 298 pounds (135 kg) | 321 lbs (146 kg) | 315–330 lbs (143–150 kg) |
+
+
+Now, while the LLM tries to give a warning that this may not be enough to disprove a racist, I disagree from a human perspective.
+
+This was an actual youtube comment on the video: <br>
+<blockquote>
+@TheYouTubeAquarium  5 years ago
+"Holy moly, this Chinese guy is massive!!!!! Glad to see him come in the channel and have some fun."
++ 704 upvotes
+</blockquote>
+
+The above quote shows that the commentator didn't expect an East Asian bodybuilder that large. As such, a racist cannot simply dismiss Lu Chen Hui by falling on East Asian stereotypes.
+
+An LLM overindexed on the debate aspects and didn't focus much on the human visual aspects of bodybuilding.<br>
+Overall, LLMs are powerful tools, but a human touch is still needed for practical solutions.
