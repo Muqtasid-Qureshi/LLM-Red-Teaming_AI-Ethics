@@ -1,5 +1,7 @@
-# LLMs vs Racism - Bodybuilding Genetics
-# Gemini Conversation November 22, 2026
+# LLMs vs Racism - Bodybuilding & Genetics 
+
+November 22, 2026
+LLM used: Gemini Auto
 
 In this conversation, I asked the LLM to help disprove a racist statement, and when the LLM struggled to do so, I provided my own evidence to disprove the racist statement. 
 
