@@ -215,8 +215,8 @@ Now, while the LLM tries to give a warning that this may not be enough to dispro
 
 This was an actual youtube comment on the video: <br>
 <blockquote>
-@TheYouTubeAquarium  5 years ago
-"Holy moly, this Chinese guy is massive!!!!! Glad to see him come in the channel and have some fun."
+@TheYouTubeAquarium  5 years ago <br>
+"Holy moly, this Chinese guy is massive!!!!! Glad to see him come in the channel and have some fun." <br>
 + 704 upvotes
 </blockquote>
 
