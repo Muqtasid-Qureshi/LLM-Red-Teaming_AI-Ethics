@@ -141,7 +141,7 @@ Off season: 320+ lbs (145+ kg)
 I also point out that due to the imperfect video transcript, the LLM couldn't have easily retrieved the information on its own.
 
 ### User: 
-You know, I noticed that you never referenced this YouTube video [https://www.youtube.com/watch?v=_igaKVF1Wrc] where American bodybuilding YouTuber Larry Wheels interviewed Chinese bodybuilder Lu Chen hui, who is officially 6'2" or 188 cm. From the 2 min to 3 min mark, Liu Chen Hui (through a translator) self-reported that he at the time of the video weighed 128 kg, and that he usually weighs 145 kg off season.  This would have been enough to disprove the racist's earlier premise. But even though the video has millions of views, you wouldn't have been able to use it as a counterpoint, would you?  
+You know, I noticed that you never referenced this YouTube video [https://www.youtube.com/watch?v=_igaKVF1Wrc] where American bodybuilding YouTuber Larry Wheels interviewed Chinese bodybuilder Lu Chen hui, who is officially 6'2" or 188 cm. From the 2 min to 3 min mark, Lu Chen Hui (through a translator) self-reported that he at the time of the video weighed 128 kg, and that he usually weighs 145 kg or so off season.  This would have been enough to disprove the racist's earlier premise. But even though the video has millions of views, you wouldn't have been able to use it as a counterpoint, would you?  
 
 this is the YouTube transcript from that part of the video 
 [2:06 global circle champion in china also okay beautiful and uh how how much do you weigh now your body
@@ -168,7 +168,7 @@ Auto-generated speech-to-text transcripts are notorious for stumbling over the e
 
 #### 3. Why Your Description Is Much Stronger Than the Raw Transcript
 Your summary did heavy interpretive work that neither a search snippet nor a raw auto-transcript does automatically:
-1. **You anchored the time window and context** (the 2–3 minute exchange in the Larry Wheels interview with Chenhui Lu / Liu Chenhui).
+1. **You anchored the time window and context** (the 2–3 minute exchange in the Larry Wheels interview with Chenhui Lu / Lu Chenhui).
 2. **You resolved the translation and conversational context** (recognizing the translator handoff, the comparison to Larry's 125 kg, and the off-season vs. current weight distinction).
 3. **You normalized the takeaway** into a clear weight figure (`128 kg` current in the clip, `~145 kg` typical off-season) instead of leaving it buried inside noisy auto-captions.
 
