@@ -1,10 +1,11 @@
 # LLMs vs Racism - Bodybuilding & Genetics 
 
-Date: November 22, 2026
-
+Date: November 22, 2026<br>
 LLM used: Gemini Auto
 
-In this conversation, I asked the LLM to help disprove a racist statement, and when the LLM struggled to do so, I provided my own evidence to disprove the racist statement. 
+In the West, it is common for racial minorities to face stereotypes.  Specifically, East Asians are often accused of being genetically bad at muscle building. This stereotype persists because of pre-existing stereotypes of Asian men and because Asian bodybuilders are not so visible in the West.
+
+In this conversation, I asked the LLM to help disprove the racist statement, and when the LLM struggled to do so, I provided my own evidence to disprove the racist statement. 
 
 This conversation stress tests AI ethics and shows much an LLM struggles to stay truthful while fighting against racism.
 
