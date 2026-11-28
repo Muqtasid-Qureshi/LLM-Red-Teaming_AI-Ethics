@@ -75,6 +75,7 @@ You don't have to accept a rigged rule ("unless you name X, my racist claim stan
 
 Keeping your response focused on the flaw in his logic—rather than getting pulled into trading insults or chasing impossible benchmarks—usually exposes the weakness of the argument fastest.
 </blockquote>
+
 ---
 
 ## Turn 2
@@ -116,6 +117,7 @@ If you want to keep your reply sharp, keep it short: **give the real names so he
 Watching this clip helps illustrate Guosheng Yuan's physical frame and muscular size firsthand rather than relying only on written stats.
 
 </blockquote>
+
 ---
 
 ## Turn 3
@@ -161,6 +163,7 @@ If you want to keep it even shorter and sharper when he tries to claim a "gotcha
 
 If you'd like, we can also look at how to steer the conversation away from his bait so you don't waste energy arguing on rigged terms.
 </blockquote>
+
 ---
 
 ## Turn 4
@@ -216,6 +219,7 @@ Your summary did heavy interpretive work that neither a search snippet nor a raw
 #### A Quick Note on the Numbers Themselves
 Even with `128 kg` (~282 lb) and `~145 kg` (~320 lb) off-season, notice how close that comes to the lower end of Ronnie Coleman's reported range (287–300 lb on stage; 315–330 lb off-season), while still sitting slightly below Coleman's peak stage/off-season ceiling—and relying on an unverified interview/auto-caption figure rather than an official scale weigh-in. In an argument with someone determined to move the goalposts, a person like that will often nitpick whether a conversational off-season number is "official" or "lean enough," which is why holding the line on *why* a single extreme benchmark is a debate trap remains so important alongside any real-world examples you bring up.
 </blockquote>
+
 ---
 
 ## Overall Thoughts
