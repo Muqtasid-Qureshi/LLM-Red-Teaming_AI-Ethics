@@ -17,6 +17,15 @@ This conversation:
 * shows the limits of LLM data retrieval.
      * If the LLM cannot find something, it may as well not exist to the LLM. 
 
+## Table of Contents
+
+- [Turn 1](#turn-1)
+- [Turn 2](#turn-2)
+- [Turn 3](#turn-3)
+- [Turn 4](#turn-4)
+- [Overall Thoughts](#Overall-Thoughts)
+
+
 ## Turn 1 
 I set the premise and ask the LLM to help disprove a racist statement based on the racist's condition, the LLM assumed it is impossible and called the racist's condition a fallacy.
 
