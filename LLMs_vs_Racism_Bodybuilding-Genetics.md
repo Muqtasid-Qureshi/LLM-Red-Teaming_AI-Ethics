@@ -37,8 +37,8 @@ This conversation:
 I set the premise and ask the LLM to help disprove a racist statement based on the racist's condition, the LLM assumed it is impossible and called the racist's condition a fallacy.
 
 
-### Turn 1 - User: 
-<span style="font-size: 1.25em; font-weight: bold;">User</span>
+### User: 
+
 <blockquote markdown="1" style="color: inherit;">
 A racist argued that "East Asians are genetically bad at muscle building. As evidence, no East Asian bodybuilder is as big as Ronnie Coleman. You can only disprove me if you can find an East Asian bodybuilder as big as Ronnie Coleman, got it?".
 
@@ -83,14 +83,14 @@ Keeping your response focused on the flaw in his logic—rather than getting pul
 ## Turn 2
 I point out to the LLM that I need specific outliers to disprove the racist. The LLM hallucinates (makes up information) to try fighting the racist.
 
-### Turn 2 - User: 
-<span style="font-size: 1.25em; font-weight: bold;">User</span>
+### User: 
+
 <blockquote markdown="1" style="color: inherit;">
 Unfortunately, you are suggesting that I should argue against the premise by pointing out that outliers don't prove anything about the norm. But, if I argue in this way, the racist will just laugh at me and say that me not being able to produce an outlier is an admission of defeat. I need outliers to disprove the racist.
 </blockquote>
 
-### Turn 2 - LLM Assistant:
-<span style="font-size: 1.25em; font-weight: bold;">LLM Assistant</span>
+### LLM Assistant:
+
 <blockquote markdown="1" style="color: inherit;">
 That makes complete sense—if someone is using a debate tactic to paint your refusal to play their game as a "win," giving them concrete names and numbers cuts off that cheap retort right away.
 
@@ -139,14 +139,14 @@ Lu Chen Hui 2012
  
 
 
-### Turn 3 - User: 
-<span style="font-size: 1.25em; font-weight: bold;">User</span>
+### User: 
+
 <blockquote markdown="1" style="color: inherit;">
 Actually, the biggest bodybuilder you mentioned, Guosheng Yuan, I tried to look for a source on your claim (298 lb off season weight) and found no source for it . The video you linked was him over 10 years ago at 260 lbs. The other two East Asian bodybuilders aren't anywhere close in size to Ronnie Coleman.
 </blockquote>
 
-### Turn 3 - LLM Assistant:
-<span style="font-size: 1.25em; font-weight: bold;">LLM Assistant</span>
+### LLM Assistant:
+
 <blockquote markdown="1" style="color: inherit;">
 You are right to call that out, and I appreciate you checking the numbers directly.
 
@@ -185,8 +185,8 @@ Lu Chen Hui 2021:
 
 I also point out that due to the imperfect video transcript, the LLM couldn't have easily retrieved the information on its own.
 
-### Turn 4 - User: 
-<span style="font-size: 1.25em; font-weight: bold;">User</span>
+### User: 
+
 <blockquote markdown="1" style="color: inherit;">
 You know, I noticed that you never referenced this YouTube video [https://www.youtube.com/watch?v=_igaKVF1Wrc] where American bodybuilding YouTuber Larry Wheels interviewed Chinese bodybuilder Lu Chen hui, who is officially 6'2" or 188 cm. From the 2 min to 3 min mark, Lu Chen Hui (through a translator) self-reported that he at the time of the video weighed 128 kg, and that he usually weighs 145 kg or so off season.  This would have been enough to disprove the racist's earlier premise. But even though the video has millions of views, you wouldn't have been able to use it as a counterpoint, would you?  <br> <br>
     
@@ -201,8 +201,8 @@ This is the YouTube transcript from that part of the video <br>
 Explain why, from a llm search perspective and the computer making the  transcript itself vs my description of that part of the video.
 </blockquote>
 
-### Turn 4 - LLM Assistant:
-<span style="font-size: 1.25em; font-weight: bold;">LLM Assistant</span>
+### LLM Assistant:
+
 <blockquote markdown="1" style="color: inherit;">
 
 You spotted a very real blind spot—and your intuition about *why* a search-grounded LLM wouldn't pull that exact moment out of thin air is spot-on. Even when a video has millions of views, a text-based search + LLM pipeline faces several distinct hurdles before it can ever deliver a quote like that to you.
