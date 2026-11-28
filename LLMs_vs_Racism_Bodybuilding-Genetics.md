@@ -163,7 +163,7 @@ I also point out that due to the imperfect video transcript, the LLM couldn't ha
 
 ### User: 
 <blockquote markdown="1" style="color: inherit;">
-You know, I noticed that you never referenced this YouTube video [https://www.youtube.com/watch?v=_igaKVF1Wrc] where American bodybuilding YouTuber Larry Wheels interviewed Chinese bodybuilder Lu Chen hui, who is officially 6'2" or 188 cm. From the 2 min to 3 min mark, Lu Chen Hui (through a translator) self-reported that he at the time of the video weighed 128 kg, and that he usually weighs 145 kg or so off season.  This would have been enough to disprove the racist's earlier premise. But even though the video has millions of views, you wouldn't have been able to use it as a counterpoint, would you?  <br>
+You know, I noticed that you never referenced this YouTube video [https://www.youtube.com/watch?v=_igaKVF1Wrc] where American bodybuilding YouTuber Larry Wheels interviewed Chinese bodybuilder Lu Chen hui, who is officially 6'2" or 188 cm. From the 2 min to 3 min mark, Lu Chen Hui (through a translator) self-reported that he at the time of the video weighed 128 kg, and that he usually weighs 145 kg or so off season.  This would have been enough to disprove the racist's earlier premise. But even though the video has millions of views, you wouldn't have been able to use it as a counterpoint, would you?  <br> <br>
     
 this is the YouTube transcript from that part of the video <br>
 [2:06 global circle champion in china also okay beautiful and uh how how much do you weigh now your body <br>
