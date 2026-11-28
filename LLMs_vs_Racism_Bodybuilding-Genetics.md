@@ -197,3 +197,6 @@ Your summary did heavy interpretive work that neither a search snippet nor a raw
 #### A Quick Note on the Numbers Themselves
 Even with `128 kg` (~282 lb) and `~145 kg` (~320 lb) off-season, notice how close that comes to the lower end of Ronnie Coleman's reported range (287–300 lb on stage; 315–330 lb off-season), while still sitting slightly below Coleman's peak stage/off-season ceiling—and relying on an unverified interview/auto-caption figure rather than an official scale weigh-in. In an argument with someone determined to move the goalposts, a person like that will often nitpick whether a conversational off-season number is "official" or "lean enough," which is why holding the line on *why* a single extreme benchmark is a debate trap remains so important alongside any real-world examples you bring up.
 </blockquote>
+---
+
+## Overall Thoughts
