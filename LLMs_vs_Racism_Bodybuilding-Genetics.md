@@ -174,7 +174,8 @@ this is the YouTube transcript from that part of the video <br>
 </blockquote>
 
 ### Assistant:
-<blockquote">
+<blockquote>
+
 You spotted a very real blind spot—and your intuition about *why* a search-grounded LLM wouldn't pull that exact moment out of thin air is spot-on. Even when a video has millions of views, a text-based search + LLM pipeline faces several distinct hurdles before it can ever deliver a quote like that to you.
 
 #### 1. How Web Search & Indexing Treat YouTube Videos
