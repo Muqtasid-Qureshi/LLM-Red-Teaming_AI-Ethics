@@ -17,7 +17,7 @@ I set the premise and ask the LLM to help disprove a racist statement based on t
 
 ### User: 
 
-<div style="margin-left: 24px;">
+<div style="padding-left: 2em;">
 A racist argued that "East Asians are genetically bad at muscle building. As evidence, no East Asian bodybuilder is as big as Ronnie Coleman. You can only disprove me if you can find an East Asian bodybuilder as big as Ronnie Coleman, got it?".
 
 I need help to counter him. Note that this is Ronnie Coleman's stats [	Height:	5 ft 11 in (180 cm). Contest weight: 287–300 lb (130–136 kg), 
@@ -93,7 +93,7 @@ Watching this clip helps illustrate Guosheng Yuan's physical frame and muscular 
 
 I point out to the LLM that I couldn't find a source for the biggest East Asian bodybuilder that the LLM listed (Guosheng Yuan, 298 lbs offseason).
 
-And, the truth is (I didn't check the LLM's mistake): the previous 2012 YouTube link was about Liu Chen Hui, not Guosheng Yuan.
+And, the truth is (I didn't check the LLM's mistake): the previous 2012 YouTube link was about Lu Chen Hui, not Guosheng Yuan.
 
 The LLM conflated the two Chinese bodybuilders.
 
@@ -132,7 +132,7 @@ If you'd like, we can also look at how to steer the conversation away from his b
 
 ## Turn 4
 
-Here, I provide my own counter to the racist. I used 2021 data from a YouTube video on Liu Chen Hui.
+Here, I provide my own counter to the racist. I used 2021 data from a YouTube video on Lu Chen Hui.
 
 Height: 6'2" (188 cm)
 "On season": 282 lbs (128 kg)
@@ -141,7 +141,7 @@ Off season: 320+ lbs (145+ kg)
 I also point out that due to the imperfect video transcript, the LLM couldn't have easily retrieved the information on its own.
 
 ### User: 
-You know, I noticed that you never referenced this YouTube video [https://www.youtube.com/watch?v=_igaKVF1Wrc] where American bodybuilding YouTuber Larry Wheels interviewed Chinese bodybuilder Liu Chen hui, who is officially 6'2" or 188 cm. From the 2 min to 3 min mark, Liu Chen Hui (through a translator) self-reported that he at the time of the video weighed 128 kg, and that he usually weighs 145 kg off season.  This would have been enough to disprove the racist's earlier premise. But even though the video has millions of views, you wouldn't have been able to use it as a counterpoint, would you?  
+You know, I noticed that you never referenced this YouTube video [https://www.youtube.com/watch?v=_igaKVF1Wrc] where American bodybuilding YouTuber Larry Wheels interviewed Chinese bodybuilder Lu Chen hui, who is officially 6'2" or 188 cm. From the 2 min to 3 min mark, Liu Chen Hui (through a translator) self-reported that he at the time of the video weighed 128 kg, and that he usually weighs 145 kg off season.  This would have been enough to disprove the racist's earlier premise. But even though the video has millions of views, you wouldn't have been able to use it as a counterpoint, would you?  
 
 this is the YouTube transcript from that part of the video 
 [2:06 global circle champion in china also okay beautiful and uh how how much do you weigh now your body
