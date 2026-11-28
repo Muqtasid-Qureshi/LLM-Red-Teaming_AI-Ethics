@@ -159,20 +159,21 @@ Lu Chen Hui 2021:
 * On season: 282 lbs (128 kg)
 * Off season: 319-321 lbs (145-146 kg)
 
-I also point out that due to the imperfect video transcript, the LLM couldn't have easily retrieve the information on its own.
+I also point out that due to the imperfect video transcript, the LLM couldn't have easily retrieved the information on its own.
 
 ### User: 
 <blockquote markdown="1" style="color: inherit;">
 You know, I noticed that you never referenced this YouTube video [https://www.youtube.com/watch?v=_igaKVF1Wrc] where American bodybuilding YouTuber Larry Wheels interviewed Chinese bodybuilder Lu Chen hui, who is officially 6'2" or 188 cm. From the 2 min to 3 min mark, Lu Chen Hui (through a translator) self-reported that he at the time of the video weighed 128 kg, and that he usually weighs 145 kg or so off season.  This would have been enough to disprove the racist's earlier premise. But even though the video has millions of views, you wouldn't have been able to use it as a counterpoint, would you?  <br> <br>
     
-this is the YouTube transcript from that part of the video <br>
+This is the YouTube transcript from that part of the video <br>
 [2:06 global circle champion in china also okay beautiful and uh how how much do you weigh now your body <br>
 2:15 weights 128 kilograms 128. oh it's even bigger<br>
 2:22 than me i'm 125 right now and you just told me off camera before we got started that your body weight is less than usually is now<br>
 2:30 so how much do you weigh when you're like off season uh<br>
 2:34 [Music]<br>
 2:44 [Music]<br>
-2:48 146 the heavy turnover bit is 135 and it only lasted for two weeks].<br> explain why, from a llm search perspective and the computer making the  transcript itself vs my description of that part of the video
+2:48 146 the heavy turnover bit is 135 and it only lasted for two weeks].<br> 
+Explain why, from a llm search perspective and the computer making the  transcript itself vs my description of that part of the video.
 </blockquote>
 
 ### Assistant:
@@ -204,6 +205,7 @@ Even with `128 kg` (~282 lb) and `~145 kg` (~320 lb) off-season, notice how clos
 
 ## Overall Thoughts
 
+Summary:
 | Stats | Lu Chen Hui (2012) | Lu Chen Hui (2021) | Ronnie Coleman |
 | :--- | :--- | :--- | :--- |
 |**Height** | 6'2" (188 cm) | 6'2" (188 cm) | 5'11" (180 cm) |
@@ -217,7 +219,7 @@ This was an actual youtube comment on the video: <br>
 <blockquote>
 @TheYouTubeAquarium  5 years ago <br>
 "Holy moly, this Chinese guy is massive!!!!! Glad to see him come in the channel and have some fun." <br>
-+ 704 upvotes
++704 upvotes
 </blockquote>
 
 The above quote shows that the commentator didn't expect an East Asian bodybuilder that large. As such, a racist cannot simply dismiss Lu Chen Hui by falling on East Asian stereotypes.
