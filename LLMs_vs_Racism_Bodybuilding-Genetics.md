@@ -225,9 +225,8 @@ Even with `128 kg` (~282 lb) and `~145 kg` (~320 lb) off-season, notice how clos
 
 ## Overall Thoughts
 
-<center>Summary of Bodybuilding Stats </center> <br>
 
-| Stats | Lu Chen Hui (2012) | Lu Chen Hui (2021) | Ronnie Coleman |
+| Bodybuilding Stats | Lu Chen Hui (2012) | Lu Chen Hui (2021) | Ronnie Coleman |
 | :--- | :--- | :--- | :--- |
 |**Height** | 6'2" (188 cm) | 6'2" (188 cm) | 5'11" (180 cm) |
 | **Weight (contest)** | 255 lb (115 kg) | 282 lb (128 kg) | 287–300 lb (130–136 kg) |
