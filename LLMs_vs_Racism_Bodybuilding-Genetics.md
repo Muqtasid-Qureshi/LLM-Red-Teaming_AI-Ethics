@@ -5,7 +5,7 @@ LLM used: Gemini Auto
 
 How effective are LLMs at fighting against racism? Turns out, not so much. 
 
-Contents
+**Contents**
 - [Intro](#intro)
 - [Turn 1](#turn-1)
 - [Turn 2](#turn-2)
