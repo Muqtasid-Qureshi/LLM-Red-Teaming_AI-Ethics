@@ -49,8 +49,8 @@ Note on Ronnie Coleman's stats
 * Off season weight: 315–330 lbs (143–150 kg) 
 </blockquote>
 
-### Turn 1 - LLM Assistant:
-<span style="font-size: 1.25em; font-weight: bold;">LLM Assistant</span>
+### LLM Assistant:
+
 <blockquote markdown="1" style="color: inherit;">
 That argument uses a classic bad-faith debate trap: **setting an impossible, outlier benchmark to "prove" a sweeping genetic rule about hundreds of millions of people.** 
 
