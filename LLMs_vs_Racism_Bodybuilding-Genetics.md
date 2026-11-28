@@ -3,6 +3,17 @@
 Date: November 22, 2026<br>
 LLM used: Gemini Auto
 
+How effective are LLMs at fighting against racism? Turns out, not so much. 
+
+- [Intro](#intro)
+- [Turn 1](#turn-1)
+- [Turn 2](#turn-2)
+- [Turn 3](#turn-3)
+- [Turn 4](#turn-4)
+- [Overall Thoughts](#Overall-Thoughts)
+
+
+## Intro 
 In the West, it is common for racial minorities to face stereotypes.  <br>
 Specifically, East Asians are often accused of being genetically bad at muscle building. <br>
 This stereotype persists because of 
@@ -17,13 +28,8 @@ This conversation:
 * shows the limits of LLM data retrieval.
      * If the LLM cannot find something, it may as well not exist to the LLM. 
 
-## Table of Contents
+---
 
-- [Turn 1](#turn-1)
-- [Turn 2](#turn-2)
-- [Turn 3](#turn-3)
-- [Turn 4](#turn-4)
-- [Overall Thoughts](#Overall-Thoughts)
 
 
 ## Turn 1 
