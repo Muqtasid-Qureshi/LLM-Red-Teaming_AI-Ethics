@@ -205,7 +205,7 @@ Even with `128 kg` (~282 lb) and `~145 kg` (~320 lb) off-season, notice how clos
 
 ## Overall Thoughts
 
-Summary:
+Summary <br>
 | Stats | Lu Chen Hui (2012) | Lu Chen Hui (2021) | Ronnie Coleman |
 | :--- | :--- | :--- | :--- |
 |**Height** | 6'2" (188 cm) | 6'2" (188 cm) | 5'11" (180 cm) |
