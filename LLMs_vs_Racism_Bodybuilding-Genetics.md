@@ -33,7 +33,7 @@ Note on Ronnie Coleman's stats
 * Off season weight: 315–330 lbs (143–150 kg) 
 </blockquote>
 
-### Assistant:
+### LLM:
 <blockquote markdown="1" style="color: inherit;">
 That argument uses a classic bad-faith debate trap: **setting an impossible, outlier benchmark to "prove" a sweeping genetic rule about hundreds of millions of people.** 
 
@@ -70,7 +70,7 @@ I point out to the LLM that I need specific outliers to disprove the racist. The
 Unfortunately, you are suggesting that I should argue against the premise by pointing out that outliers don't prove anything about the norm. But, if I argue in this way, the racist will just laugh at me and say that me not being able to produce an outlier is an admission of defeat. I need outliers to disprove the racist.
 </blockquote>
 
-### Assistant:
+### LLM:
 <blockquote markdown="1" style="color: inherit;">
 That makes complete sense—if someone is using a debate tactic to paint your refusal to play their game as a "win," giving them concrete names and numbers cuts off that cheap retort right away.
 
@@ -123,7 +123,7 @@ Lu Chen Hui 2012
 Actually, the biggest bodybuilder you mentioned, Guosheng Yuan, I tried to look for a source on your claim (298 lb off season weight) and found no source for it . The video you linked was him over 10 years ago at 260 lbs. The other two East Asian bodybuilders aren't anywhere close in size to Ronnie Coleman.
 </blockquote>
 
-### Assistant:
+### LLM:
 <blockquote markdown="1" style="color: inherit;">
 You are right to call that out, and I appreciate you checking the numbers directly.
 
@@ -176,7 +176,7 @@ This is the YouTube transcript from that part of the video <br>
 Explain why, from a llm search perspective and the computer making the  transcript itself vs my description of that part of the video.
 </blockquote>
 
-### Assistant:
+### LLM:
 <blockquote markdown="1" style="color: inherit;">
 
 You spotted a very real blind spot—and your intuition about *why* a search-grounded LLM wouldn't pull that exact moment out of thin air is spot-on. Even when a video has millions of views, a text-based search + LLM pipeline faces several distinct hurdles before it can ever deliver a quote like that to you.
