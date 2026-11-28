@@ -29,8 +29,8 @@ A racist argued that "East Asians are genetically bad at muscle building. As evi
 I need help to counter him. <br>
 Note on Ronnie Coleman's stats
 * Height:	5 ft 11 in (180 cm).
-* Contest weight: 287–300 lb (130–136 kg)
-* Off season weight: 315–330 lb (143–150 kg) 
+* Contest weight: 287–300 lbs (130–136 kg)
+* Off season weight: 315–330 lbs (143–150 kg) 
 </blockquote>
 
 ### Assistant:
@@ -205,5 +205,5 @@ Even with `128 kg` (~282 lb) and `~145 kg` (~320 lb) off-season, notice how clos
 | Stats | Lu Chen Hui (2012) | Lu Chen Hui (2021) | Ronnie Coleman |
 | :--- | :--- | :--- | :--- |
 |**Height** | 6'2" (188 cm) | 6'2" (188 cm) | 5'11" (180 cm) |
-| **Weight (contest)** | South Korea | Open-class bodybuilder; competed in Mr. Olympia Open and Arnold Classic | ~5'9" (176 cm); heavy bulk reported around 111–117+ kg (~245–270 lb) |
-| **Weight (off-season)** | South Korea | Bodybuilder and fitness competitor | ~5'10" (177.5 cm); ~215–225 lb (93–102 kg) |
+| **Weight (contest)** | 255 pounds (115 kg) | 282 lbs (128 kg) |287–300 lbs (130–136 kg) |
+| **Weight (off-season)** | 298 pounds (135 kg) | 321 lbs (146 kg) | 315–330 lbs (143–150 kg) |
