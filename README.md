@@ -1,6 +1,6 @@
 # LLM Red-Teaming / Notes
 
-https://muqtasid-qureshi.github.io/LLM-Red-Teaming---AI-Ethics/
+https://muqtasid-qureshi.github.io/LLM-Red-Teaming_AI-Ethics/
 
 Welcome! Browse the pages below:
 
