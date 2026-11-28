@@ -16,10 +16,13 @@ I set the premise and ask the LLM to help disprove a racist statement based on t
 
 
 ### User: 
+
+<div style="margin-left: 24px;">
 A racist argued that "East Asians are genetically bad at muscle building. As evidence, no East Asian bodybuilder is as big as Ronnie Coleman. You can only disprove me if you can find an East Asian bodybuilder as big as Ronnie Coleman, got it?".
 
 I need help to counter him. Note that this is Ronnie Coleman's stats [	Height:	5 ft 11 in (180 cm). Contest weight: 287–300 lb (130–136 kg), 
 Off season weight: 315–330 lb (143–150 kg) ]
+</div>
 
 ### Assistant:
 That argument uses a classic bad-faith debate trap: **setting an impossible, outlier benchmark to "prove" a sweeping genetic rule about hundreds of millions of people.** 
