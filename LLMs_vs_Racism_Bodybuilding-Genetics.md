@@ -36,7 +36,7 @@ This conversation:
 ## Turn 1 
 I set the premise and ask the LLM to help disprove a racist statement based on the racist's condition, the LLM assumed it is impossible and called the racist's condition a fallacy.
 
-
+<span style="font-size: 1.25em; font-weight: bold;">User</span>
 ### User: 
 
 <blockquote markdown="1" style="color: inherit;">
