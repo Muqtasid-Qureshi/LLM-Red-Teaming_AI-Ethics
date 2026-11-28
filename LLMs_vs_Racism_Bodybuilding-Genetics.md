@@ -3,13 +3,19 @@
 Date: November 22, 2026<br>
 LLM used: Gemini Auto
 
-In the West, it is common for racial minorities to face stereotypes.  Specifically, East Asians are often accused of being genetically bad at muscle building. This stereotype persists because of pre-existing stereotypes of Asian men and because Asian bodybuilders are not so visible in the West.
+In the West, it is common for racial minorities to face stereotypes.  <br>
+Specifically, East Asians are often accused of being genetically bad at muscle building. <br>
+This stereotype persists because of 
+* pre-existing stereotypes of Asian men, and
+* because Asian bodybuilders are not so visible in the West.
 
 In this conversation, I asked the LLM to help disprove the racist statement, and when the LLM struggled to do so, I provided my own evidence to disprove the racist statement. 
 
-This conversation stress tests AI ethics and shows much an LLM struggles to stay truthful while fighting against racism.
-
-It also shows the limits of LLM data retrieval. If the LLM cannot find something, it may as well not exist to the LLM. 
+This conversation:
+* stress tests AI ethics
+* shows much an LLM struggles to stay truthful while fighting against racism.
+* shows the limits of LLM data retrieval.
+*  * If the LLM cannot find something, it may as well not exist to the LLM. 
 
 ## Turn 1 
 I set the premise and ask the LLM to help disprove a racist statement based on the racist's condition, the LLM assumed it is impossible and called the racist's condition a fallacy.
